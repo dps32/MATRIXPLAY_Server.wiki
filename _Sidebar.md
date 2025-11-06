@@ -6,7 +6,7 @@
 
 ### 🎨 Disseny
 
-- [[Look & Feel](Look&Feel (paleta de colors | tipografies | disseny vistes))](Look-&-Feel)
+- [[Look&Feel (paleta de colors | tipografies | disseny vistes)](Look&Feel (paleta de colors | tipografies | disseny vistes))](Look-&-Feel)
 - [[Paleta de Colores](Paleta-de-Colores)](Paleta-de-Colores)
 - [[Tipografias](Tipografias)](Tipografias)
 - [[Components UI](Components-UI)](Components-UI)
