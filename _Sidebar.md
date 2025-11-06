@@ -1,17 +1,17 @@
-## 🎮 MatrixPlay
+##  MatrixPlay
 
-### 📚 Documentació
+### Documentació
 
 - [[Home](Home)](Home)
 
-### 🎨 Disseny
+### Disseny
 
-- [[Look&Feel)](Look&Feel (paleta de colors | tipografies | disseny vistes))](Look&Feel (paleta de colors | tipografies | disseny vistes))
-- [[Paleta de Colores](Paleta-de-Colores)](Paleta-de-Colores)
+- [[Look&Feel)](Look&Feel (paleta de colors | tipografies | disseny vistes))](Look&Feel))
+- [[Paleta de Colors](Paleta-de-Colors)](Paleta-de-Colors)
 - [[Tipografias](Tipografias)](Tipografias)
 - [[Components UI](Components-UI)](Components-UI)
 
-### 📱 Plataformes
+### Plataformes
 
 - [[Android](Android)](Android)
 - [[Desktop (JavaFX)](Desktop-JavaFX)](Desktop-JavaFX)
