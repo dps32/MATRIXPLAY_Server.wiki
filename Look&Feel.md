@@ -15,7 +15,7 @@
 ### Link de descàrrega o font utilitzada
 
 ***
-## **Disseny vistes**
+## **Components UI**
 ### Desktop
 ### Android
 ### RPI
