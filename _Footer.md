@@ -1,11 +1,9 @@
-<div align="center">
 🎮 MatrixPlay
 Grupo 1 - Esquizofrénicos
 
 Victor Asensio • Daniel Pons • Laura Toro
 
-<sub>© 2025 MatrixPlay</sub>
+© 2025 MatrixPlay
 
-</div>
 MatrixPlay | Grupo 1 (Esquizofrénicos) | Victor Asensio • Daniel Pons • Laura Toro
 
