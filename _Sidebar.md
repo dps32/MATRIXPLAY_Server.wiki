@@ -8,7 +8,7 @@
 
 - [Look&Feel](Look&Feel (paleta de colors | tipografies | disseny vistes))
   - [Paleta de Colors](Look&Feel#paleta-de-colors)
-  - [Tipografies](Look&Feel#tipografies)
+  - [Tipografia](Look&Feel#tipografia)
   - [Components UI](Look&Feel#components-ui)
 ---
 
