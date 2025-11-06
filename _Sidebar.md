@@ -7,9 +7,9 @@
 ### Disseny
 
 - [Look&Feel](Look&Feel (paleta de colors | tipografies | disseny vistes))
--- [Paleta de colors](Paleta-de-colors)
--- [Tipografias](Tipografias)
--- [Components UI](Components-UI)
+- [Paleta de colors](Paleta-de-colors)
+- [Tipografias](Tipografias)
+- [Components UI](Components-UI)
 
 ---
 
