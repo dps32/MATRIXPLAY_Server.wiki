@@ -2,20 +2,14 @@
 
 ### Documentació
 
-- [[Home](Home)](Home)
+- [Home](Home)
 
 ### Disseny
 
 - [Look&Feel](Look&Feel (paleta de colors | tipografies | disseny vistes))
-- [[Paleta de Colors](Paleta-de-Colors)](Paleta-de-Colors)
-- [[Tipografias](Tipografias)](Tipografias)
-- [[Components UI](Components-UI)](Components-UI)
-
-### Plataformes
-
-- [[Android](Android)](Android)
-- [[Desktop (JavaFX)](Desktop-JavaFX)](Desktop-JavaFX)
-- [[Raspberry Pi](Raspberry-Pi)](Raspberry-Pi)
+- [Paleta de Colors](Paleta-de-Colors)
+- [Tipografias](Tipografias)
+- [Components UI](Components-UI)
 
 ---
 
