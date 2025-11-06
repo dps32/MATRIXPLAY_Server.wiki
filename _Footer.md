@@ -1,5 +1,3 @@
-
-***
 🎮 **MatrixPlay**
 > Projecte desenvolupat per Grupo 1 - Esquizofrénicos
 
