@@ -1,6 +1,11 @@
-## 🎮 **MatrixPlay**
-### Projecte desenvolupat per Grupo 1 - Esquizofrénicos
-## 👥 **Equip de desenvolupament**
-### Victor Asensio • Daniel Pons • Laura Toro
+<div align="center">
+🎮 MatrixPlay
+Grupo 1 - Esquizofrénicos
 
-### © 2025 MatrixPlay | Grupo 1 (Esquizofrénicos)
+Victor Asensio • Daniel Pons • Laura Toro
+
+<sub>© 2025 MatrixPlay</sub>
+
+</div>---
+MatrixPlay | Grupo 1 (Esquizofrénicos) | Victor Asensio • Daniel Pons • Laura Toro
+
