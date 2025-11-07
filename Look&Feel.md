@@ -9,7 +9,7 @@
 ***
 ## **Tipografia**
 ### Font principal (títols)
-[lletra pixel](https://github.com/Typhon0/AnimateFX)
+[lletra pixel](https://fonts.google.com/specimen/Pixelify+Sans?preview.text=P%20O%20N%20G%20&query=pixel)
 ### Font secundària (text cos)
 ### Mides de font (H1, H2, H3, body, caption...)
 ### Pesos (regular, bold, light...)
