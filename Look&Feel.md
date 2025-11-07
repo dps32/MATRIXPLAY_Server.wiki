@@ -21,11 +21,11 @@
 #### LOGIN (CONFIG)
 ![login](resources/LoginPONG.png)
 #### WAITING ROOM
-![waiting](url)
+![waiting](resources/waitingPONG.png)
 #### COUNTDOWN
-![countdown](url)
+![countdown](resources/countdownPONG.png)
 #### GAME
-![game app](url)
+![game app](resources/gamePONG.png)
 ### RPI
 #### GAME
-![game rpi](url)
+![game rpi](resources/playRPI.png)
