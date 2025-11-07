@@ -10,8 +10,8 @@
   - [Paleta de Colors](Look&Feel#paleta-de-colors)
   - [Tipografia](Look&Feel#tipografia)
   - [Components UI](Look&Feel#components-ui)
-     - [Desktop](Look&Feel#components-ui#desktop)
-     - [Android](Look&Feel#components-ui#android)
+     - Desktop
+     - Android
 ---
 
 **Grupo 1 (Schizofrenicy)**
