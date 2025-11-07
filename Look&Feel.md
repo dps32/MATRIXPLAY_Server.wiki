@@ -19,7 +19,7 @@
 ### Desktop
 ### Android
 #### LOGIN (CONFIG)
-![login](url)
+![login](resources/LoginPONG.png)
 #### WAITING ROOM
 ![waiting](url)
 #### COUNTDOWN
