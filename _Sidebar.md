@@ -12,4 +12,4 @@
   - [Components UI](Look&Feel#components-ui)
 ---
 
-**Grupo 1 (Esquizofrénicos)**
+**Grupo 1 (Schizofrenicy)**
