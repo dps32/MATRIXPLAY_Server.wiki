@@ -18,4 +18,14 @@
 ## **Components UI**
 ### Desktop
 ### Android
+#### LOGIN (CONFIG)
+![login](url)
+#### WAITING ROOM
+![waiting](url)
+#### COUNTDOWN
+![countdown](url)
+#### GAME
+![game app](url)
 ### RPI
+#### GAME
+![game rpi](url)
