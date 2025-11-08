@@ -1,31 +1,34 @@
-## **Paleta de colors**
-### Colors primaris
-### Colors d'accent
-### Colors de fons
-### Colors de text
-### Estats (success, warning, error, info)
-### Codis en HEX, RGB i si cal Android XML
+# **Paleta de colors**
+## Colors primaris
+## Colors d'accent
+## Colors de fons
+## Colors de text
+## Estats (success, warning, error, info)
+## Codis en HEX, RGB i si cal Android XML
 
 ***
-## **Tipografia**
-### Font principal (títols)
-### Font secundària (text cos)
-### Mides de font (H1, H2, H3, body, caption...)
-### Pesos (regular, bold, light...)
-### Link de descàrrega o font utilitzada
-
+# **Tipografia**
+## Font principal (títols)
+## Font secundària (text cos)
+## Mides de font (H1, H2, H3, body, caption...)
+## Pesos (regular, bold, light...)
+## Link de descàrrega o font utilitzada
+- [lletra pixel](https://fonts.google.com/specimen/Pixelify+Sans?preview.text=P%20O%20N%20G%20&query=pixel)
 ***
-## **Components UI**
-### Desktop
-### Android
-#### LOGIN (CONFIG)
-![login](url)
-#### WAITING ROOM
-![waiting](url)
-#### COUNTDOWN
-![countdown](url)
-#### GAME
-![game app](url)
-### RPI
-#### GAME
-![game rpi](url)
+# **Components UI**
+## Desktop
+### LOGIN (CONFIG)
+![login](resources/desktopInterface.png) 
+
+## Android
+### LOGIN (CONFIG)
+![login](resources/LoginPONG.png)
+### WAITING ROOM
+![waiting](resources/waitingPONG.png)
+### COUNTDOWN
+![countdown](resources/countdownPONG.png)
+### GAME
+![game app](resources/gamePONG.png)
+## RPI
+### GAME
+![game rpi](resources/playRPI.png)
