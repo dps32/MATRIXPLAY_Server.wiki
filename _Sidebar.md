@@ -12,6 +12,9 @@
   - [Components UI](Look&Feel#components-ui)
      - Desktop
      - Android
+
+### Protocol d'accions (API)
+
 ---
 
 **Grupo 1 (Schizofrenicy)**
