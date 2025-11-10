@@ -18,7 +18,7 @@
 # **Components UI**
 ## Desktop
 ### LOGIN (CONFIG)
-![login](resources/desktopInterface.png) 
+![loginDsk](resources/logDsk.png) 
 
 ## Android
 ### LOGIN (CONFIG)
