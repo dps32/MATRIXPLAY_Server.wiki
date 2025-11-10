@@ -1,6 +1,5 @@
 # **Paleta de colors**
 ## Colors primaris
-![paletaColores](resources/paletaColores.png) 
 
 ## Colors d'accent
 ## Colors de fons
