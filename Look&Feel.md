@@ -20,15 +20,31 @@
 ### LOGIN (CONFIG)
 ![loginDsk](resources/logDsk.png) 
 
+### WAITING ROOM
+![waitingDsk](resources/waitDsk.png)
+
+### COUNTDOWN
+![countdownDsk](resources/countdownDsk.png)
+
+### GAME
+![game dsk](resources/playDsk.png)
+
+
 ## Android
 ### LOGIN (CONFIG)
 ![login](resources/LoginPONG.png)
+
 ### WAITING ROOM
 ![waiting](resources/waitingPONG.png)
+
 ### COUNTDOWN
 ![countdown](resources/countdownPONG.png)
+
 ### GAME
 ![game app](resources/gamePONG.png)
+
+
 ## RPI
+
 ### GAME
 ![game rpi](resources/playRPI.png)
