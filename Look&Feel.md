@@ -12,11 +12,12 @@
 ***
 # **Tipografia**
 ## Font principal (títols)
+- PRESS START 2P
 ## Font secundària (text cos)
 ## Mides de font (H1, H2, H3, body, caption...)
 ## Pesos (regular, bold, light...)
 ## Link de descàrrega o font utilitzada
-- [lletra pixel](https://fonts.google.com/specimen/Pixelify+Sans?preview.text=P%20O%20N%20G%20&query=pixel)
+- [Lletra Pixel](https://fonts.google.com/specimen/Press+Start+2P)
 ***
 # **Components UI**
 ## Desktop
