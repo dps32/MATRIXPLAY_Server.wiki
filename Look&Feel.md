@@ -23,6 +23,9 @@
 ### GAME
 ![game dsk](resources/playDsk.png)
 
+### WINNER STATE
+![winner dsk](resources/winnerView.png)
+
 
 ## Android
 ### LOGIN (CONFIG)
