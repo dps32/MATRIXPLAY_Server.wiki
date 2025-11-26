@@ -6,9 +6,6 @@
 # **Tipografia**
 ## Font principal (títols)
 - PRESS START 2P
-## Font secundària (text cos)
-## Mides de font (H1, H2, H3, body, caption...)
-## Pesos (regular, bold, light...)
 ## Link de descàrrega o font utilitzada
 - [Lletra Pixel](https://fonts.google.com/specimen/Press+Start+2P)
 ***
