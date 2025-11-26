@@ -14,9 +14,6 @@
 ### LOGIN (CONFIG)
 ![loginDsk](resources/logDsk.png) 
 
-### WAITING ROOM
-![waitingDsk](resources/waitDsk.png)
-
 ### COUNTDOWN
 ![countdownDsk](resources/countdownDsk.png)
 
